@@ -1,6 +1,6 @@
 {
   "name": "@leap-ai/sdk",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Official TypeScript and JavaScript SDK for the Leap API: generate images, video, audio, music, speech, 3D models, and transcripts from one balance.",
   "license": "MIT",
   "type": "module",
