@@ -128,7 +128,7 @@ npm run check:drift:live   # verify openapi/openapi.json matches live tryleap.ai
 
 ## Links
 
-- [Leap API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs)
+- [Leap SDK documentation](https://www.tryleap.ai/docs/sdks?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs) · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs)
 - [OpenAPI 3.1 spec](https://www.tryleap.ai/docs/openapi.json)
 - [Leap CLI (`@leap-ai/cli`)](https://github.com/leap-ai/cli) · [Homebrew tap](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
