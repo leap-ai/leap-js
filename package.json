@@ -49,7 +49,7 @@
   "bugs": {
     "url": "https://github.com/leap-ai/leap-js/issues"
   },
-  "author": "Leap Labs Inc. <hello@tryleap.ai>",
+  "author": "Fuen, Inc. <hello@tryleap.ai>",
   "scripts": {
     "generate": "node scripts/generate.mjs",
     "build": "tsup src/index.ts --format esm,cjs --dts --clean",
