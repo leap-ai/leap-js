@@ -128,8 +128,9 @@ npm run check:drift:live   # verify openapi/openapi.json matches live tryleap.ai
 
 ## Links
 
-- [Leap (tryleap.ai)](https://www.tryleap.ai?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_home) · [Leap SDK documentation](https://www.tryleap.ai/docs/sdks?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs) · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs)
+- [Leap (tryleap.ai)](https://www.tryleap.ai?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_home) · [Leap Developers](https://www.tryleap.ai/developers?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_developers) · [Leap SDK docs](https://www.tryleap.ai/docs/sdks?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs) · [API quickstart](https://www.tryleap.ai/docs/quickstart?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_docs)
 - [OpenAPI 3.1 spec](https://www.tryleap.ai/docs/openapi.json)
+- Packages: [npm `@leap-ai/sdk`](https://www.npmjs.com/package/@leap-ai/sdk) · [npm `@leap-ai/cli`](https://www.npmjs.com/package/@leap-ai/cli) · [PyPI `leap-ai`](https://pypi.org/project/leap-ai/)
 - [Leap Python SDK (`leap-ai`)](https://github.com/leap-ai/leap-python) · [Leap CLI (`@leap-ai/cli`)](https://github.com/leap-ai/cli) · [Homebrew tap](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
 - [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
