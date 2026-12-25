@@ -18,7 +18,7 @@ npm install @leap-ai/sdk
 import { Leap } from "@leap-ai/sdk";
 
 const leap = new Leap({ apiKey: null });
-const model = await leap.publicModels.retrieve("black-forest-labs/flux-2-pro");
+const model = await leap.publicModels.retrieve("google/nano-banana-3");
 
 console.log(model.pricing, model.input_schema);
 ```
@@ -35,14 +35,14 @@ const leap = new Leap(); // reads process.env.LEAP_API_KEY
 
 // 1. Check exact price first
 const quote = await leap.quotes.create({
-  model: "black-forest-labs/flux-2-pro",
+  model: "google/nano-banana-3",
   input: { prompt: "A lemon tart on a marble cafe table", aspect_ratio: "3:4" },
 });
 console.log("Quoted cost (USD):", quote.cost_usd);
 
 // 2. Run and wait for completion
 const generation = await leap.generations.run({
-  model: "black-forest-labs/flux-2-pro",
+  model: "google/nano-banana-3",
   input: { prompt: "A lemon tart on a marble cafe table", aspect_ratio: "3:4" },
 });
 
@@ -92,7 +92,7 @@ await verifyWebhookSignature({
 import { LeapError, LeapGenerationError } from "@leap-ai/sdk";
 
 try {
-  await leap.generations.run({ model: "google/veo-3.1-fast", input: { prompt: "Ocean waves", duration: 4 } });
+  await leap.generations.run({ model: "kling/kling-4.0", input: { prompt: "Ocean waves at golden hour", duration: 5 } });
 } catch (error) {
   if (error instanceof LeapError) {
     console.error(error.status, error.type, error.code, error.param, error.requestId);
