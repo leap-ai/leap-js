@@ -1,6 +1,6 @@
 {
   "name": "@leap-ai/sdk",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Official TypeScript and JavaScript SDK for the Leap API: generate images, video, audio, music, speech, 3D models, and transcripts from one balance.",
   "license": "MIT",
   "type": "module",
@@ -41,7 +41,7 @@
     "flux",
     "elevenlabs"
   ],
-  "homepage": "https://www.tryleap.ai/docs/quickstart",
+  "homepage": "https://www.tryleap.ai/developers",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/leap-ai/leap-js.git"

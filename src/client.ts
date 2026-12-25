@@ -8,7 +8,7 @@ import {
 import { verifyWebhookSignature, type VerifyWebhookOptions } from "./webhooks.js";
 
 export const DEFAULT_BASE_URL = "https://api.tryleap.ai";
-export const SDK_VERSION = "2.0.2";
+export const SDK_VERSION = "2.0.3";
 
 const MAX_RETRY_AFTER_MS = 60_000;
 const MIN_POLL_INTERVAL_MS = 200;
