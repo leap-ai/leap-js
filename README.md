@@ -132,6 +132,6 @@ npm run check:drift:live   # verify openapi/openapi.json matches live tryleap.ai
 - [OpenAPI 3.1 spec](https://www.tryleap.ai/docs/openapi.json)
 - [Leap CLI (`@leap-ai/cli`)](https://github.com/leap-ai/cli) · [Homebrew tap](https://github.com/leap-ai/homebrew-tap)
 - [Leap Agent Skills (Claude Code, Codex, Cursor)](https://github.com/leap-ai/skills)
-- [Wallpapers AI (Next.js starter)](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
+- [App Templates (Next.js studio starter)](https://github.com/leap-ai/app-templates) · [Wallpapers AI](https://github.com/leap-ai/wallpapers-ai) · [Ambience (Chrome MV3)](https://github.com/leap-ai/ambience)
 - [All GitHub examples](https://www.tryleap.ai/docs/examples/github?utm_source=github&utm_medium=referral&utm_campaign=leap_js&utm_content=readme_examples)
 - [Security policy](SECURITY.md) · [MIT License](LICENSE)
