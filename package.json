@@ -1,0 +1,76 @@
+{
+  "name": "@leap-ai/sdk",
+  "version": "2.0.0",
+  "description": "Official TypeScript and JavaScript SDK for the Leap API: generate images, video, audio, music, speech, 3D models, and transcripts from one balance.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "leap",
+    "leap-ai",
+    "sdk",
+    "typescript",
+    "ai-image",
+    "ai-video",
+    "text-to-speech",
+    "music-generation",
+    "3d",
+    "veo",
+    "kling",
+    "flux",
+    "elevenlabs"
+  ],
+  "homepage": "https://www.tryleap.ai/docs/quickstart",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leap-ai/leap-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/leap-ai/leap-js/issues"
+  },
+  "author": "Leap Labs Inc. <hello@tryleap.ai>",
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "check:drift": "node scripts/check-drift.mjs",
+    "check:drift:live": "node scripts/check-drift.mjs --live",
+    "check": "npm run typecheck && npm run build && npm run check:drift && npm test",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "openapi-typescript": "^7.6.1",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
