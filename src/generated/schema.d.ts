@@ -849,7 +849,7 @@ export interface components {
                     at: number;
                 };
             };
-            /** @description For a recipe sold as a finished set at one price: `title`, what you add (`uploads`), what you get (`gets`), how many images one run makes (`count`), and a recipe that makes a cheap first sample from the same upload (`sample`). Absent for the rest. */
+            /** @description Deprecated. Do not use this field. */
             outcome?: {
                 title: string;
                 uploads: string;
@@ -1083,7 +1083,7 @@ export interface components {
                     at: number;
                 };
             };
-            /** @description For a recipe sold as a finished set at one price: `title`, what you add (`uploads`), what you get (`gets`), how many images one run makes (`count`), and a recipe that makes a cheap first sample from the same upload (`sample`). Absent for the rest. */
+            /** @description Deprecated. Do not use this field. */
             outcome?: {
                 title: string;
                 uploads: string;
